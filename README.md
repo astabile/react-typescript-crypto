@@ -2,6 +2,10 @@
 
 A modern, real-time cryptocurrency price tracking application built with React, TypeScript, and Vite. Get instant quotes for top cryptocurrencies in multiple fiat currencies.
 
+## 🌐 Live Demo
+
+Check out the live application: [https://astabile-react-typescript-crypto.netlify.app/](https://astabile-react-typescript-crypto.netlify.app/)
+
 ## 🚀 Features
 
 - **Real-time Crypto Prices**: Fetch current prices for top 20 cryptocurrencies by market cap
